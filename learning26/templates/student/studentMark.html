@@ -1,0 +1,7 @@
+<h1>Student Marks</h1>
+{% for student in students %}
+    <div style="border:1px solid black; padding:10px; margin-bottom:10px;">
+        <p><b>Name:</b> {{ student.name }}</p>
+        <p><b>Mark:</b> {{ student.marks }}</p>
+    </div>
+{% endfor %} 

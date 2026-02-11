@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Roll Numbers</title>
+</head>
+<body>
+
+<h2>Student Roll Number Page</h2>
+
+{% for student in students %}
+    <div style="border:1px solid black; padding:10px; margin-bottom:10px;">
+        <p><b>Roll No:</b> {{ student.rollno }}</p>
+        <p><b>Name:</b> {{ student.name }}</p>
+        <p><b>Age:</b> {{ student.age }}</p>
+        <p><b>City:</b> {{ student.city }}</p>
+    </div>
+{% endfor %}
+
+<a href="{% url 'dashboard' %}">Back to Dashboard</a>
+
+</body>
+</html>
